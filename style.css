@@ -1,0 +1,9 @@
+h1 {font-size: 400%;
+   color: brown;
+}
+h1 {border-style: double;
+    border-color: aquamarine;
+    border-width: 6px;}
+#ima1 {margin-left: 30%;
+       width: 50%;
+    }    
